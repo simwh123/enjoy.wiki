@@ -4,14 +4,17 @@
 |sc|SCanner|키보드로 입력을 받기 위한 변수
 |var?|String, int|Scanner로 입력을 받아 값을 저장하는 변수
 
+회원가입 성공
+
+https://github.com/simwh123/enjoy/assets/160683556/6a6e62dc-9d2f-46c8-9d5e-eb58ac84d2d9
+
+회원가입 실패 * ID복을 허용하지 않는다
+
+https://github.com/simwh123/enjoy/assets/160683556/dab7519c-a1dd-483f-9b0c-3e3295b7d39f
+
+로그인 성공과 실패
+
+https://github.com/simwh123/enjoy/assets/160683556/7518f0f5-2d3c-4519-bf33-222e9de86f7e
 
 
-
-https://github.com/simwh123/enjoy/assets/160683556/2187640e-4624-4d8b-abc2-24d8da8e3bbf
-
-
-https://github.com/simwh123/enjoy/assets/160683556/e1ff50d8-8bb7-44cf-8a4d-a3ef868040de
-
-
-https://github.com/simwh123/enjoy/assets/160683556/05610aa4-0d95-4e9f-b4c0-cedf0560cf9d
 
