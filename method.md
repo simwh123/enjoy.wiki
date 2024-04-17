@@ -1,3 +1,5 @@
+<a href ="https://github.com/simwh123/enjoy/blob/main/Test01/Test02.java">method 코드</a>
+
 DB 연결을 위한 메소드
 |메소드이름|활용범위|
 |---|---|
