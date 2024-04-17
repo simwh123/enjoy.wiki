@@ -1,2 +1,2 @@
-1. <a href="https://github.com/simwh123/enjoy/wiki/java%EC%99%80-DB%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%80%EC%9E%A5,%EC%B6%9C%EB%A0%A5">첫번째 미니프로젝트</a>
+1. <a href="https://github.com/simwh123/enjoy/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8">첫번째 미니프로젝트</a>
 
