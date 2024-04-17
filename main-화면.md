@@ -1,9 +1,8 @@
 |변수명|변수타입|설명|
 |---|---|---|
+|sc|SCanner|키보드로 입력을 받기위한 변수
+|cone|class|사용할 메소드들을 불러오기위한 클래스의 객체
 |var?|String, int|Scanner로 입력을 받아 값을 저장하는 변수
-|stmt|Statement|데이터베이스 사용을 위한 변수
-|pstmt|PreparedStatement|데이터베이스 사용을 위한 변수
-|con|Connection|데이터베이스 사용을 위한 변수
-|rs|ResultSet|데이터베이스 사용을 위한 변수
+
 
 
