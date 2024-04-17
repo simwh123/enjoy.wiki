@@ -4,6 +4,8 @@
 |sc|SCanner|키보드로 입력을 받기 위한 변수
 |var?|String, int|Scanner로 입력을 받아 값을 저장하는 변수
 
+<a href = "https://github.com/simwh123/enjoy/blob/main/Test01/Test01.java">메인화면 코드</a>
+
 ### 회원가입 성공
 
 https://github.com/simwh123/enjoy/assets/160683556/6a6e62dc-9d2f-46c8-9d5e-eb58ac84d2d9
@@ -16,6 +18,6 @@ https://github.com/simwh123/enjoy/assets/160683556/dab7519c-a1dd-483f-9b0c-3e329
 
 https://github.com/simwh123/enjoy/assets/160683556/7518f0f5-2d3c-4519-bf33-222e9de86f7e
 
-<a href = "https://github.com/simwh123/enjoy/blob/main/Test01/Test01.java">메인화면 코드</a>
+
 
 
