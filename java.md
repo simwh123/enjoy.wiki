@@ -1,4 +1,4 @@
-1. ###전체적이 구성 시각화
+1. ### 전체적 구성
 ![시각](https://github.com/simwh123/enjoy/assets/160683556/defaf611-1253-4788-a5a0-0128a6870ed7)
 
 
