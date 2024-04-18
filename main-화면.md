@@ -6,7 +6,7 @@
 
 <a href = "https://github.com/simwh123/enjoy/blob/main/Test01/Test01.java">메인화면 코드</a>
 
-### [회원가입](https://github.com/simwh123/enjoy/blob/main/Test01/video/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.mp4)
+### [회원가입](https://github.com/simwh123/enjoy/blob/main/Test01/video/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.gif)
 - ID는 고유 값으로서 중복을 허용하지 않는다.
 - 비밀번호는 4자리 이상 8자리 이하를 입력하여야한다
 
