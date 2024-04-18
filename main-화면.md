@@ -7,6 +7,8 @@
 <a href = "https://github.com/simwh123/enjoy/blob/main/Test01/Test01.java">메인화면 코드</a>
 
 ### [회원가입](https://github.com/simwh123/enjoy/blob/main/Test01/video/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.gif)
+- 중복제거
+
 
 ### [로그인](https://github.com/simwh123/enjoy/blob/main/Test01/video/%EB%A1%9C%EA%B7%B8%EC%9D%B8.gif)
 
