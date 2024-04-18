@@ -6,9 +6,8 @@
 
 <a href = "https://github.com/simwh123/enjoy/blob/main/Test01/Test01.java">메인화면 코드</a>
 
-### 회원가입 성공
-
-
+### 회원가입
+![회원가입](https://github.com/simwh123/enjoy/assets/160683556/2315cf8e-cca0-43c4-b73c-c64a5e135683)
 
 ### 회원가입 실패 * ID복을 허용하지 않는다
 
