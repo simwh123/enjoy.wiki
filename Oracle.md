@@ -8,6 +8,7 @@
 |PW|고객의 비밀번호|NOT NULL|
 |NAME|고객의 이름|NOT NULL|
 |MONEY|고객이 가지고있는 돈의 여부|NULL허용|
+
 ![회원정보 테이블](https://github.com/simwh123/enjoy/assets/160683556/99d472c3-78c9-49f3-b279-58e97400a6a3)
 
 ### 상품
